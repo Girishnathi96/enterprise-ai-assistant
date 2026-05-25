@@ -4,8 +4,6 @@
 FastAPI backend that answers questions using an LLM with input/output guardrails and JSONL logging.
 This repo simulates a two-person workflow.
 
-- Person A: Backend + GenAI integration
-- Person B: Evaluation + Documentation
 
 ## Endpoints
 - GET /health
@@ -14,7 +12,7 @@ This repo simulates a two-person workflow.
 ## Logging
 Interactions are logged with timestamps and guardrail decisions.
 
-## Evaluation (Person B)
+## Evaluation
 Manual scoring metrics:
 - Relevance
 - Completeness
